@@ -93,3 +93,5 @@ For industry-style distributions, the system compiles the environment actively l
 
 ---
 **Designed, Maintained, and Hand-Coded natively for advanced local Desktop Database Application concepts and constraints.**
+
+The .EXE release can be donwloaded from github.
