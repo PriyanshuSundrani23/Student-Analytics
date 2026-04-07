@@ -1,0 +1,16 @@
+# Compiled class files
+bin/
+
+# Windows/Mac Temporary Files
+.DS_Store
+Thumbs.db
+
+# Temporary builder files used by our scripts
+sources.txt
+jpackage_input/
+
+# Packaged Release Outputs
+release/
+SmartStudentAnalytics-Windows-Release.zip
+*.exe
+*.jar
